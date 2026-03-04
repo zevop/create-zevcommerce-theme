@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#4B5563",
+      "background": "#ffffff",
+      "text": "#374151"
+    },
+    "typography": {
+      "headingFont": "Inter",
+      "bodyFont": "Inter"
+    }
+  },
+  "layout": {
+    "header": ["header"],
+    "body": ["hero"],
+    "footer": ["footer"]
+  },
+  "sections": {
+    "header": { "type": "header", "settings": { "title": "My Store" }, "blocks": [] },
+    "hero": { "type": "hero", "settings": { "heading": "Welcome", "subheading": "Discover our latest collection" }, "blocks": [] },
+    "footer": { "type": "footer", "settings": {}, "blocks": [] }
+  }
+}
